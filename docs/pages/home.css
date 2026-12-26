@@ -99,6 +99,15 @@ footer nav { font-size: 14px }
   .notes { gap: 4% }
   .notes h2 { font-size: 21px }
 }
+@media (min-width: 931px) and (max-height: 760px) {
+  .frame { max-width: min(1392px, max(1024px, 195vh)) }
+  header { height: 68px }
+  .hero { padding-block: 4vh 5vh }
+  .intro { padding-bottom: 14px }
+  h1 { font-size: clamp(54px, 5.85vw, 68px); margin-block: 20px }
+  .lead { font-size: 17px; margin-bottom: 22px; text-wrap: pretty }
+  .controls { margin-top: 12px }
+}
 @media (max-width: 930px) {
   .frame { width: min(90%, 745px) }
   .hero, .examples, .questions { grid-template-columns: 1fr; gap: 38px; padding-block: 50px }
