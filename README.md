@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ShiroKSH/RustTake/releases/latest">Release notes and checksum</a> &nbsp; <a href="#keyboard-shortcuts">Keyboard shortcuts</a> &nbsp; <a href="GUIDE.ru.md">По-русски</a>
+  <a href="https://shiroksh.github.io/RustTake/">Watch the demos</a> &nbsp; <a href="https://github.com/ShiroKSH/RustTake/releases/latest">Release notes and checksum</a> &nbsp; <a href="#keyboard-shortcuts">Keyboard shortcuts</a> &nbsp; <a href="GUIDE.ru.md">По-русски</a>
 </p>
 
 <p align="center">
