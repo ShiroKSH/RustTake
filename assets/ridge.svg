@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="sky" x2="0.05" y2="1">
+ <stop stop-color="#f46846"/><stop offset=".45" stop-color="#ffb05e"/><stop offset=".72" stop-color="#ffdc90"/><stop offset="1" stop-color="#937762"/>
+ </linearGradient>
+ <radialGradient id="sun"><stop stop-color="#fff5aa"/><stop offset="1" stop-color="#ffce73" stop-opacity="0"/></radialGradient>
+ <linearGradient id="light" x2=".18" y2="1"><stop stop-color="#fc8851"/><stop offset="1" stop-color="#ffca77"/></linearGradient>
+ <linearGradient id="shade" x2="0" y2="1"><stop stop-color="#974151"/><stop offset=".87" stop-color="#e78b65"/></linearGradient>
+ <linearGradient id="long" x2="0" y2="1"><stop stop-color="#654253"/><stop offset="1" stop-color="#c78768"/></linearGradient>
+ <linearGradient id="lake" x2="0" y2="1"><stop stop-color="#ffe4a0"/><stop offset=".85" stop-color="#c28970"/></linearGradient>
+</defs>
+<path d="M0 0H1600V900H0Z" fill="url(#sky)"/>
+<circle cx="1128" cy="306" r="446" fill="url(#sun)" opacity=".74"/>
+<circle cx="1128" cy="306" r="151" fill="#fff1b1"/>
+<g fill="#ffda91" opacity=".55">
+<path d="M0 230L343 220 416 226 699 236 541 238 285 232 0 245ZM945 187l168-5 125 2 109-8 253 6v7l-410-2-135 4z"/>
+<path d="M572 305l207-8 82 6 160 1-205 5-226-1zM1210 265l117-2 273-15v29l-72-7-125 2zM104 162l82-2 117 2-59 3z"/>
+</g>
+<path fill="url(#light)" d="M0 494l129-78 167 83 178-61 119 74 174-98 59 12 81-27 21 3 48-40 54 33 65 21 74-43 50 17 95-42 41-53 42 17 85-91 46 7 72-68v590H0Z"/>
+<path fill="url(#shade)" d="M0 334l83 54 26 34 82 16 81 53 73 4 114 60 43-12 99 32 48-49 61-19 42-46 36 7 67-70 45 13 54-75 23 10 51 77 17 6 37 40 29-8 34 47 49-18 25-32 19 5 35-63 49-33 16-38 15-1 35-55 87 81 32 4 99 97v292H0Z"/>
+<path fill="#ffbb74" d="M530 604l117-78 61-19 42-46 36 7 67-70 45 13 54-75-13 58 16 22-38-11-3 36-26 3-66 89 22-62-44 37-45 21 29-47-81 49-32 39zM1150 514l47-45 21 6 39-66 43-32 20-40 14-1 29-48-13 56-23 27 3 16-35 22 15-5-20 33-61 50 15-32z"/>
+<path fill="#bd645a" d="M951 336l28 12 40 66 8 44 31 33-45-24-19-60-17-14 3-13-24-9zM1363 284l54 72 49 9-16 20-62-51 9 44-33-52z"/>
+<path fill="url(#long)" d="M0 421l54 4 98 68 66-4 92 64 72 1 43 40 150 45 87-27 82-2 56-51 36 6 34-28 55 21 47-27 66-70 52 76 41-35 45 20 85-26 63-57 52-28 57-84 72-24 43-74 52-15v506H0Z"/>
+<path fill="#eb9262" d="M846 604l91-53 35-18 66-72-24 55-26 6-38 32 11-2-20 24zM1210 566l45-52 46-22 31-55 44-16 53-80 68-29 54-77-7 51-51 43-15 33-44 22 6-15-18 40-58 38 6-12-47 34-32 51z"/>
+<path fill="#59465a" d="M0 430l94 31 54 58 57 13 71 42 42-4 77 56 60 12 66 12 72 20 76-5 106-54 57 8 51-32 98 39 69-30 47-28 29 5 79-32 39 4 96-45 67-67 58-38 72 3 63-83v547H0z"/>
+<path fill="#98706a" d="M254 657l137-42 96 53 62-14 135 23 73-25 41 13 104-31 81 9 103-59 89 30 134-36 291-71v276H0Z"/>
+<path d="M0 485l159 38 95 43 90 43 53 2 72 33 129 12 94 32 105-4 68-20 73 6 150-37 72-28 62 9 117-30 169-90 92 9v271H0Z" fill="#6e6361"/>
+<path fill="url(#lake)" d="M0 690h1600v210H0z"/>
+<path fill="#ffe5ab" d="M678 716l460 4-263 4 74-2zM870 731h179l-33 4-82-2zM681 755l311 2-221 2zM881 776l142-2 111 2zM747 801h135l-32 3z"/>
+<path fill="#525664" d="M0 522l212 59 99 12 86 43 168 19 95 39 123 9-783 9zM1600 393l-192 94-151 92-35 5-95 69-155 27-44 17 672 11z"/>
+<path fill="#394959" d="M0 451l133 67 113 99 84 7 107 49 72 10 188 42-697 9zM1600 443l-190 94-81 75-62 8-53 45-85 28-83 25 554 4z"/>
+<!--grove-->
+<g fill="none" stroke="#432e31" stroke-width="4" stroke-linecap="round">
+ <path d="M791 260q16 0 23 12 3-15 21-20M733 297q9-2 16 6 5-10 14-11M853 213q11 0 16 7 3-10 16-12"/>
+</g>
+<g fill="#232128" font-family="Segoe UI">
+ <path d="M86 89l21-36 13 21 8-13 17 28z"/><path d="M100 77l7-12 8 12-8-4z" fill="#ff9971"/>
+ <text x="159" y="88" font-weight="700" font-size="39" letter-spacing="-2">Roam</text>
+ <text x="105" y="287" font-size="21" font-weight="700" letter-spacing="8">THE ALPINE JOURNAL</text>
+ <text x="88" y="442" font-family="Georgia" font-size="163" letter-spacing="-10">Dolomites</text>
+ <g font-size="24" font-weight="700"><text x="1130" y="82">Places</text><text x="1270" y="82">Stories</text><path d="M1454 64h58v4h-58zm14 14h44v4h-44z"/></g>
+</g>
+<g font-family="Segoe UI" fill="#fff1d2">
+ <rect x="101" y="595" width="311" height="79" rx="40"/>
+ <text x="142" y="645" font-size="27" fill="#202327" font-weight="700">Explore trails</text>
+ <path d="M336 633h36m-14-14 14 14-14 14" stroke="#202327" stroke-width="3" fill="none"/>
+ <text x="100" y="833" font-size="25" letter-spacing="2">01</text>
+ <path stroke="#fff1d2" stroke-width="3" opacity=".4" d="M161 825h195"/><path stroke="#fff1d2" stroke-width="3" d="M161 825h49"/>
+ <text x="376" y="833" font-size="25" letter-spacing="2">04</text>
+ <text x="1500" y="833" text-anchor="end" font-size="24" letter-spacing="6">NORTHERN ITALY</text>
+</g>
+</svg>

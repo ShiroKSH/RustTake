@@ -1,0 +1,7 @@
+/target/
+*.pdb
+/dist/
+*.mp4
+*.gif
+!docs/*.gif
+/.vs/
