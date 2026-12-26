@@ -1,0 +1,57 @@
+name: Build Windows release
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref_type == 'tag' && startsWith(github.ref_name, 'v')
+    runs-on: windows-2025
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      id-token: write
+      attestations: write
+    env:
+      CARGO_INCREMENTAL: "0"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check release tag
+        shell: pwsh
+        run: |
+          $package = (cargo metadata --format-version 1 --no-deps --locked | ConvertFrom-Json).packages[0]
+          if ("v$($package.version)" -cne $env:GITHUB_REF_NAME) { throw "Tag differs from Cargo.toml" }
+
+      - name: Compile the portable executable
+        shell: pwsh
+        run: |
+          $env:CARGO_ENCODED_RUSTFLAGS = "--remap-path-prefix=$HOME=/rusttake-build"
+          cargo build --locked --release
+          if ($LASTEXITCODE) { exit $LASTEXITCODE }
+          Copy-Item -LiteralPath 'target/release/RustTake.exe' -Destination 'RustTake.exe'
+          $digest = (Get-FileHash -LiteralPath RustTake.exe -Algorithm SHA256).Hash.ToLowerInvariant()
+          "$digest  RustTake.exe" | Set-Content -Encoding ascii -LiteralPath SHA256SUMS.txt
+
+      - name: Attest the Windows build
+        uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6 # v4
+        with:
+          subject-path: RustTake.exe
+
+      - name: Attach files to the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $draft = gh release view $env:GITHUB_REF_NAME --json isDraft --jq '.isDraft'
+          if ($LASTEXITCODE -or $draft -ne 'true') { throw "Expected a draft release" }
+          gh release upload $env:GITHUB_REF_NAME RustTake.exe SHA256SUMS.txt
