@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f6f0">
+  <meta name="description" content="Save a 30-second screen replay on Windows, zoom in on clicks, mask personal data locally, and export a GIF or MP4 that fits your upload limit.">
+  <title>RustTake | 30-second screen replay for Windows</title>
+  <link rel="canonical" href="https://shiroksh.github.io/RustTake/">
+  <link rel="icon" type="image/png" href="icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shiroksh.github.io/RustTake/">
+  <meta property="og:title" content="RustTake | Save the last 30 seconds of your screen">
+  <meta property="og:description" content="Capture a bug, hide personal details and share a GIF or MP4. Free, open source and local on Windows.">
+  <meta property="og:image" content="https://shiroksh.github.io/RustTake/editor.png">
+  <meta property="og:image:width" content="1080">
+  <meta property="og:image:height" content="638">
+  <meta property="og:image:alt" content="RustTake showing a mountain scene in its Windows clip editor">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "RustTake",
+    "url": "https://shiroksh.github.io/RustTake/",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "MultimediaApplication",
+    "softwareVersion": "0.1.0",
+    "downloadUrl": "https://github.com/ShiroKSH/RustTake/releases/latest/download/RustTake.exe",
+    "screenshot": "https://shiroksh.github.io/RustTake/editor.png",
+    "license": "https://github.com/ShiroKSH/RustTake/blob/main/LICENSE",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <link rel="stylesheet" href="pages/home.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.8 2.9 5.9 6.5 1-4.7 4.5 1.1 6.5-5.8-3.1-5.8 3.1 1.1-6.5-4.7-4.5 6.5-1Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="4"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8Z" fill="currentColor"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to demo</a>
+  <header class="frame">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="34" height="34">RustTake</a>
+    <nav aria-label="Main">
+      <a href="#exports">Sample files</a>
+      <a href="#questions">FAQ</a>
+      <a class="github" href="https://github.com/ShiroKSH/RustTake"><svg aria-hidden="true"><use href="#star"/></svg>Star on GitHub</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="frame hero" aria-labelledby="headline">
+      <div class="intro">
+        <p class="eyebrow"><span class="record" aria-hidden="true"></span> Windows screen recorder</p>
+        <h1 id="headline">Save the last<br><span>30 seconds.</span></h1>
+        <p class="lead">Turn on Replay before you start. When the bug happens, press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F9</kbd> to keep the moment. Trim it and share a GIF or MP4.</p>
+        <a class="download" href="https://github.com/ShiroKSH/RustTake/releases/latest/download/RustTake.exe"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows x64</a>
+        <p class="small">Portable EXE, 16.1 MB. <a href="https://github.com/ShiroKSH/RustTake/releases/tag/v0.1.0">v0.1.0 and checksum</a></p>
+      </div>
+      <figure class="tour" data-tour>
+        <video id="screen" width="1258" height="744" src="editor.mp4" poster="editor.png" controls muted loop playsinline preload="metadata" aria-label="The RustTake editor automatically zooming in on clicks in a sample travel page"></video>
+        <figcaption class="controls" hidden>
+          <button type="button" class="player" aria-controls="screen" aria-label="Play demo"><svg aria-hidden="true"><use href="#play"/></svg></button>
+          <div class="track" role="group" aria-label="Choose a demonstration">
+            <button type="button" data-clip="editor" aria-controls="screen" aria-pressed="true">Follow clicks</button>
+            <button type="button" data-clip="privacy" aria-controls="screen" aria-pressed="false">Mask details</button>
+          </div>
+          <a class="expand" href="editor.mp4" aria-label="Open full-size demo"><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </figcaption>
+        <noscript><a href="privacy.mp4">Watch local masking in action</a></noscript>
+      </figure>
+    </section>
+    <div class="frame notes">
+      <article><span>01</span><h2>Choose what to record</h2><p>Pick a whole screen, one window or a region. Use the rolling buffer or record a longer walkthrough.</p></article>
+      <article><span>02</span><h2>Direct the viewer’s eye</h2><p>Follow the cursor, zoom in on clicks and step through the clip frame by frame. Adjust the background, corners and shadow.</p></article>
+      <article><span>03</span><h2>Check for private details</h2><p>Windows OCR looks for emails, passwords and tokens on your device. Review its suggestions and cover anything it missed.</p></article>
+    </div>
+    <section id="exports">
+      <div class="frame examples">
+        <div>
+          <p class="eyebrow">Real exports</p>
+          <h2>One clip.<br>Under 1 MB.</h2>
+          <p>These files came from the same eight-second demo with the same size limit. Download both to compare motion and text clarity.</p>
+        </div>
+        <div class="files">
+          <a href="sample.mp4" download="RustTake-sample.mp4"><strong>MP4</strong><span>1280 × 720 at 24 fps</span><b>626 KB</b><svg aria-hidden="true"><use href="#down"/></svg></a>
+          <a href="sample.gif" download="RustTake-sample.gif"><strong>GIF</strong><span>384 × 216 at 10 fps</span><b>923 KB</b><svg aria-hidden="true"><use href="#down"/></svg></a>
+          <p>RustTake checks the actual file size and can reduce bitrate, resolution or frame rate to fit. Results depend on your recording.</p>
+        </div>
+      </div>
+    </section>
+    <section id="questions" aria-labelledby="faq" class="frame questions">
+      <h2 id="faq">Before you record</h2>
+      <div>
+        <details><summary>Is my screen always being recorded?</summary><p>No. Turn on Replay or Record to start. Replay keeps up to 30 seconds of active recording in memory. Saving the replay stops capture. No account or upload is required.</p></details>
+        <details><summary>Where do copied clips go?</summary><p>Copy reuses your last export or saves a new file to <code>Videos\RustTake</code>. The file stays there after you paste it. Export your work before closing the editor.</p></details>
+        <details><summary>Does RustTake record audio?</summary><p>Version 0.1.0 records silent clips. A regular recording stops at 10 minutes or 1.2 GB of compressed frames, whichever comes first.</p></details>
+        <details><summary>Which Windows versions work?</summary><p>Windows 10 version 2004 or later and Windows 11 on x64, with Direct3D 11. MP4 uses Media Foundation. Install a Windows OCR language to scan for private details. The interface supports English and Russian.</p></details>
+        <details><summary>How can I verify the download?</summary><p>The portable EXE has no Authenticode signature. The <a href="https://github.com/ShiroKSH/RustTake/releases/latest">release notes</a> include its SHA-256 checksum and a command to verify the GitHub build attestation.</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="frame">
+    <span>RustTake by <a href="https://github.com/ShiroKSH">ShiroKSH</a></span>
+    <nav aria-label="More resources"><a href="https://github.com/ShiroKSH/RustTake#keyboard-shortcuts">Shortcuts</a><a href="https://github.com/ShiroKSH/RustTake/issues">Feedback</a><a href="https://github.com/ShiroKSH/RustTake/blob/main/LICENSE">MIT license</a><a href="https://github.com/ShiroKSH/RustTake/blob/main/GUIDE.ru.md" lang="ru">По-русски</a></nav>
+  </footer>
+</body>
+</html>
