@@ -1,5 +1,7 @@
 # RustTake changelog
 
+## [0.1.1 Unreleased](https://github.com/ShiroKSH/RustTake/compare/v0.1.0...main)
+
 ## [0.1.0](https://github.com/ShiroKSH/RustTake/releases/tag/v0.1.0) (2026-12-26)
 
 - Record a display, window or region using Windows Graphics Capture.
